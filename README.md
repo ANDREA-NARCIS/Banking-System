@@ -13,20 +13,9 @@ Persistent Storage – Data is saved in MySQL using JPA/Hibernate, tables are au
 Interactive Menu – Console-based menu for easy interaction.
 
 **Project Structure**
-banking-system/
-├─ src/
-│  ├─ main/
-│  │  ├─ java/
-│  │  │  └─ com/banking/
-│  │  │     ├─ models/       # Customer, Account, Transaction entities
-│  │  │     ├─ services/     # BankService logic
-│  │  │     ├─ utils/        # DB utility classes
-│  │  │     └─ Main.java     # Entry point with interactive menu
-│  └─ resources/
-│     └─ META-INF/
-│        └─ persistence.xml  # JPA persistence configuration
-├─ pom.xml
-└─ README.md
+
+<img width="569" height="291" alt="image" src="https://github.com/user-attachments/assets/7096a92c-1154-4411-b222-b8520d887aeb" />
+
 
 **Database Setup**
 Create an empty MySQL database, e.g.:
